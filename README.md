@@ -62,7 +62,3 @@ Strokes are stored as 0-1 coordinates, so resizing the window or moving to a pro
 - **Camera is blocked:** allow it in the address bar's site settings, then press **Try again**.
 - **Ink is jittery:** light the room from the front, and keep your hand 0.5 to 2 metres from the camera.
 - **Pinch is not detected:** turn your palm toward the camera so both fingertips are visible.
-
-## Credits
-
-Hand tracking by [MediaPipe Hands](https://developers.google.com/mediapipe/solutions/vision/hand_landmarker). This version is a rewrite of the original Air Pen prototype.
